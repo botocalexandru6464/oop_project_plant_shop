@@ -1,0 +1,32 @@
+[
+    {
+        "name": "plant",
+        "price": 0,
+        "quantity": 0,
+        "species": "fun"
+    },
+    {
+        "name": "tree",
+        "price": 20,
+        "quantity": 0,
+        "species": "pretty"
+    },
+    {
+        "name": "animal?",
+        "price": 0,
+        "quantity": 0,
+        "species": "fun"
+    },
+    {
+        "name": "flower",
+        "price": 0,
+        "quantity": 0,
+        "species": "pretty"
+    },
+    {
+        "name": "idk",
+        "price": 0,
+        "quantity": 25,
+        "species": ""
+    }
+]
